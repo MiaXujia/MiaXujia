@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🌟 Welcome to My GitHub Profile
-![Typing SVG](https://readme-typing-svg.demolab.com/?color=4B0082&size=19&center=true&width=850&duration=4000&pause=1800&lines=因为我就算知道了真正的你;也想在你身边;想要喜欢你。;——+小糸侑《终将成为你》)
+![Typing SVG](https://readme-typing-svg.demolab.com/?color=4B0082&size=19&center=true&width=850&duration=4000&pause=1800&lines=如果可以的话我希望从未认识过你;十二月的冬天我不陪你过了。——+各自安好吧)
 ## 🔥 Skills & Interests
 
 ### 技术栈
