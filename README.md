@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🌟 Welcome to My GitHub Profile
-![Typing SVG](https://readme-typing-svg.demolab.com/?color=4B0082&size=19&center=true&width=850&duration=4000&pause=1800&lines=如果可以的话我希望从未认识过你;十二月的冬天我不陪你过了。——+各自安好吧)
+![Typing SVG](https://readme-typing-svg.demolab.com/?color=4B0082&size=19&center=true&width=850&duration=4000&pause=1800&lines=相见不如多怀念;十二月的冬天我不陪你过了。——+希望你能天天开心)
 ## 🔥 Skills & Interests
 
 ### 技术栈
